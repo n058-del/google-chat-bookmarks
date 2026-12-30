@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "סימניות לצ'אט של גוגל",
+  "version": "1.2",
+  "description": "סמני הודעות בצ'אט וקפצי אליהן בלחיצה, עם הערות.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*", "https://chat.google.com/*"],
+      "all_frames": true,
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
